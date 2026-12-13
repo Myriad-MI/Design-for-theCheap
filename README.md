@@ -1,5 +1,5 @@
 # Design-for-theCheap
-A collection of automobile 4-view orthographic Reference Sheets for Cars and Bikes you waont even find on the Internet Archive.Free for use! Requests are allowed!(just dont cpyright me 😅)
+A collection of automobile 4-view orthographic Reference Sheets for Cars and Bikes you waont even find on the Internet Archive.Free for use! Requests are allowed!(just don't copyright me 😅)
 
 A public collection of uncompressed, full-resolution orthographic reference sheets for 3D modeling.
 
