@@ -7,9 +7,9 @@ A public collection of uncompressed, full-resolution orthographic reference shee
 
 ## Browse by Folder
 
-* **[Cars](./cars/)** — Multi-view automotive reference sheets
-* **[Motorcycles](./motorcycles/)** — Multi-view motorcycle reference sheets
-* **[Parts & Misc](./misc/)** — Wheels, engines, and component blueprints
+* **[Cars](./Cars/)** — Multi-view automotive reference sheets
+* **[Motorcycles](./Motorcycles/)** — Multi-view motorcycle reference sheets
+* **[Parts & Misc](./Misc/)** — Wheels, engines, and component blueprints
 
 ---
 
