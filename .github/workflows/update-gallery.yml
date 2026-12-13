@@ -1,0 +1,86 @@
+name: Auto-Update Brand Galleries
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.png'
+      - '**.jpg'
+      - '**.jpeg'
+      - '**.webp'
+
+permissions:
+  contents: write
+
+jobs:
+  build-galleries:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate README galleries
+        run: |
+          python3 -c '
+          import os, urllib.parse
+
+          exts = (".png", ".jpg", ".jpeg", ".webp")
+          folders = sorted([d for d in os.listdir(".") if os.path.isdir(d) and not d.startswith(".")])
+
+          root_lines = [
+              "# CAD Reference Sheets",
+              "",
+              "Uncompressed, full-resolution reference sheets organized by brand. Click any brand below to view its thumbnail gallery.",
+              "",
+              "## Brands",
+              ""
+          ]
+
+          for folder in folders:
+              images = sorted([f for f in os.listdir(folder) if f.lower().endswith(exts)])
+              if not images:
+                  continue
+
+              brand_title = folder.replace("-", " ").replace("_", " ").title()
+              root_lines.append(f"* **[{brand_title}](./{urllib.parse.quote(folder)}/)** ({len(images)} sheets)")
+
+              # Create a 3-column thumbnail table inside the brand folder
+              sub_lines = [
+                  f"# {brand_title} Reference Sheets",
+                  "",
+                  "[← Back to All Brands](../README.md)",
+                  "",
+                  "| | | |",
+                  "| :---: | :---: | :---: |"
+              ]
+
+              row = []
+              for img in images:
+                  encoded_img = urllib.parse.quote(img)
+                  title = os.path.splitext(img)[0].replace("-", " ").replace("_", " ").title()
+                  cell = f"[![{title}](./{encoded_img})](./{encoded_img}?raw=true)<br>**{title}**"
+                  row.append(cell)
+                  if len(row) == 3:
+                      sub_lines.append("| " + " | ".join(row) + " |")
+                      row = []
+
+              if row:
+                  while len(row) < 3:
+                      row.append("")
+                  sub_lines.append("| " + " | ".join(row) + " |")
+
+              with open(os.path.join(folder, "README.md"), "w") as f:
+                  f.write("\n".join(sub_lines))
+
+          with open("README.md", "w") as f:
+              f.write("\n".join(root_lines))
+          '
+
+      - name: Commit updated READMEs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add README.md */README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update brand thumbnail galleries"
+          git push
