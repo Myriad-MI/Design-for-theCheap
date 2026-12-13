@@ -1,5 +1,5 @@
 # Design-for-theCheap
-(Disclaimer: This repository consists of images made and modified using AI)
+<h6>(Disclaimer: This repository consists of images made and modified using AI)</h6></br>
 A collection of automobile 4-view orthographic Reference Sheets for Cars and Bikes you waont even find on the Internet Archive.Free for use! Requests are allowed!(just don't copyright me 😅)
 
 A public collection of uncompressed, full-resolution orthographic reference sheets for 3D modeling.
@@ -23,4 +23,4 @@ A public collection of uncompressed, full-resolution orthographic reference shee
 
 Files are organized inside folders using lowercase letters and hyphens (for example: `brand-model-year.png`) for clean direct linking.
 
-<h4>(All images here are rendered in their signature factory launch colorway. If you want otherwise, please use a suitable AI image generator accordingly!)</h4>
+<h6>(All images here are rendered in their signature factory launch colorway. If you want otherwise, please use a suitable AI image generator accordingly!)</h6>
