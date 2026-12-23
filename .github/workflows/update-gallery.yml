@@ -1,6 +1,7 @@
 name: Auto-Update Brand Galleries
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -23,33 +24,33 @@ jobs:
       - name: Generate README galleries
         run: |
           python3 -c '
-          import os, urllib.parse
+          import os, re, urllib.parse
 
           exts = (".png", ".jpg", ".jpeg", ".webp")
-          folders = sorted([d for d in os.listdir(".") if os.path.isdir(d) and not d.startswith(".")])
 
-          root_lines = [
-              "# CAD Reference Sheets",
-              "",
-              "Uncompressed, full-resolution reference sheets organized by brand. Click any brand below to view its thumbnail gallery.",
-              "",
-              "## Brands",
-              ""
-          ]
+          def format_label(name):
+              clean = name.replace("-", " ").replace("_", " ")
+              return clean if clean.isupper() else clean.title()
 
-          for folder in folders:
-              images = sorted([f for f in os.listdir(folder) if f.lower().endswith(exts)])
+          def format_img_title(filename):
+              base = os.path.splitext(filename)[0]
+              match = re.search(r"[-_]((?:19|20)\d{2}(?:[-_](?:19|20)\d{2})?)$", base)
+              if match:
+                  year_part = match.group(1).replace("_", "-")
+                  name_part = base[:match.start()].replace("-", " ").replace("_", " ").title()
+                  return f"{name_part} ({year_part})"
+              return base.replace("-", " ").replace("_", " ").title()
+
+          def write_gallery(folder_path, brand_title, depth):
+              images = sorted([f for f in os.listdir(folder_path) if f.lower().endswith(exts)])
               if not images:
-                  continue
+                  return 0
 
-              brand_title = folder.replace("-", " ").replace("_", " ").title()
-              root_lines.append(f"* **[{brand_title}](./{urllib.parse.quote(folder)}/)** ({len(images)} sheets)")
-
-              # Create a 3-column thumbnail table inside the brand folder
+              back_link = "../" * depth + "README.md"
               sub_lines = [
                   f"# {brand_title} Reference Sheets",
                   "",
-                  "[← Back to All Brands](../README.md)",
+                  f"[← Back to All Brands]({back_link})",
                   "",
                   "| | | |",
                   "| :---: | :---: | :---: |"
@@ -58,7 +59,7 @@ jobs:
               row = []
               for img in images:
                   encoded_img = urllib.parse.quote(img)
-                  title = os.path.splitext(img)[0].replace("-", " ").replace("_", " ").title()
+                  title = format_img_title(img)
                   cell = f"[![{title}](./{encoded_img})](./{encoded_img}?raw=true)<br>**{title}**"
                   row.append(cell)
                   if len(row) == 3:
@@ -70,8 +71,46 @@ jobs:
                       row.append("")
                   sub_lines.append("| " + " | ".join(row) + " |")
 
-              with open(os.path.join(folder, "README.md"), "w") as f:
+              with open(os.path.join(folder_path, "README.md"), "w") as f:
                   f.write("\n".join(sub_lines))
+              return len(images)
+
+          root_lines = [
+              "# CAD Reference Sheets",
+              "",
+              "Uncompressed, full-resolution reference sheets organized by category and brand. Click any brand below to view its thumbnail gallery.",
+              ""
+          ]
+
+          top_folders = sorted([d for d in os.listdir(".") if os.path.isdir(d) and not d.startswith(".")])
+
+          for top in top_folders:
+              # Check 1-level deep (e.g., KTM/img.png)
+              direct_count = write_gallery(top, format_label(top), 1)
+              
+              # Check 2-levels deep (e.g., Motorcycles/KTM/img.png)
+              sub_folders = sorted([
+                  s for s in os.listdir(top)
+                  if os.path.isdir(os.path.join(top, s)) and not s.startswith(".")
+              ])
+              
+              cat_entries = []
+              for sub in sub_folders:
+                  sub_path = os.path.join(top, sub)
+                  brand_title = format_label(sub)
+                  count = write_gallery(sub_path, brand_title, 2)
+                  if count > 0:
+                      rel_url = f"./{urllib.parse.quote(top)}/{urllib.parse.quote(sub)}/"
+                      cat_entries.append(f"* **[{brand_title}]({rel_url})** ({count} sheets)")
+
+              if direct_count > 0 or cat_entries:
+                  root_lines.append(f"## {format_label(top)}")
+                  root_lines.append("")
+                  if direct_count > 0:
+                      brand_title = format_label(top)
+                      root_lines.append(f"* **[{brand_title}](./{urllib.parse.quote(top)}/)** ({direct_count} sheets)")
+                  root_lines.extend(cat_entries)
+                  root_lines.append("")
 
           with open("README.md", "w") as f:
               f.write("\n".join(root_lines))
@@ -81,6 +120,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add README.md */README.md
+          git add -A
           git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update brand thumbnail galleries"
           git push
