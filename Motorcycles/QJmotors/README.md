@@ -1,4 +1,4 @@
-# Qjmotors Reference Sheets
+# QJmotors Reference Sheets
 
 [← All Brands](../../README.md) &nbsp;•&nbsp; **2 Sheets**
 
