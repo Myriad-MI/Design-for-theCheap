@@ -12,5 +12,5 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 * **[CFMOTO](./Motorcycles/CFMOTO/)** (12 sheets)
 * **[Ducati](./Motorcycles/Ducati/)** (6 sheets)
 * **[Kove](./Motorcycles/Kove/)** (3 sheets)
-* **[Lifan(PFMOTO)](./Motorcycles/Lifan%28PFMOTO%29/)** (19 sheets)
+* **[Lifan(PFMOTO)](./Motorcycles/Lifan%28PFMOTO%29/)** (20 sheets)
 * **[QJmotors](./Motorcycles/QJmotors/)** (2 sheets)

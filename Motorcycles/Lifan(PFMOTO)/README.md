@@ -1,6 +1,6 @@
 # Lifan(PFMOTO) Reference Sheets
 
-[← All Brands](../../README.md) &nbsp;•&nbsp; **19 Sheets**
+[← All Brands](../../README.md) &nbsp;•&nbsp; **20 Sheets**
 
 <table>
   <tr>
@@ -31,11 +31,11 @@
   <tr>
     <td width="33%" align="center" valign="bottom"><a href="./lifan-blink-250.jpg"><img src="./lifan-blink-250.jpg" alt="Lifan Blink 250" height="160"></a><br><br><a href="./lifan-blink-250.jpg"><b>Lifan Blink 250</b></a><br><sub>JPG • Full Resolution</sub></td>
     <td width="33%" align="center" valign="bottom"><a href="./lifan-k19.jpg"><img src="./lifan-k19.jpg" alt="Lifan K19" height="160"></a><br><br><a href="./lifan-k19.jpg"><b>Lifan K19</b></a><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33%" align="center" valign="bottom"><a href="./lifan-v400.jpg"><img src="./lifan-v400.jpg" alt="Lifan V400" height="160"></a><br><br><a href="./lifan-v400.jpg"><b>Lifan V400</b></a><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="./lifan-v16-%28lycan-250%29.jpg"><img src="./lifan-v16-%28lycan-250%29.jpg" alt="Lifan V16 (lycan 250)" height="160"></a><br><br><a href="./lifan-v16-%28lycan-250%29.jpg"><b>Lifan V16 (lycan 250)</b></a><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
+    <td width="33%" align="center" valign="bottom"><a href="./lifan-v400.jpg"><img src="./lifan-v400.jpg" alt="Lifan V400" height="160"></a><br><br><a href="./lifan-v400.jpg"><b>Lifan V400</b></a><br><sub>JPG • Full Resolution</sub></td>
     <td width="33%" align="center" valign="bottom"><a href="./lifan-x%E2%80%93trial-250.jpg"><img src="./lifan-x%E2%80%93trial-250.jpg" alt="Lifan X–trial 250" height="160"></a><br><br><a href="./lifan-x%E2%80%93trial-250.jpg"><b>Lifan X–trial 250</b></a><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33%"></td>
     <td width="33%"></td>
   </tr>
 </table>
