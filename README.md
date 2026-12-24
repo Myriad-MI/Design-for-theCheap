@@ -10,6 +10,6 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 ## Motorcycles
 
 * **[CFMOTO](./Motorcycles/CFMOTO/)** (12 sheets)
-* **[Ducati](./Motorcycles/Ducati/)** (7 sheets)
+* **[Ducati](./Motorcycles/Ducati/)** (6 sheets)
 * **[Kove](./Motorcycles/Kove/)** (3 sheets)
 * **[Qjmotors](./Motorcycles/QJmotors/)** (2 sheets)
