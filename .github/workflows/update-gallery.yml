@@ -114,7 +114,7 @@ jobs:
                   cell = (
                       f"<td width=\"33%\" align=\"center\" valign=\"bottom\">"
                       f"<a href=\"./{encoded_img}\">"
-                      f"<img src=\"./{encoded_img}\" alt=\"{safe_title}\" height=\"160\">"
+                      f"<img src=\"./{encoded_img}\" alt=\"{safe_title}\" width=\"100%\">"
                       f"</a><br><br>"
                       f"<a href=\"./{encoded_img}\"><b>{safe_title}</b></a><br>"
                       f"<sub>{ext_label} • Full Resolution</sub>"
