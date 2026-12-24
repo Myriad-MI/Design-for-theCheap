@@ -1,12 +1,1 @@
-Motorcycles/CFMOTO/cfmoto-v4-sr-rr-2027.jpg -> CFMOTO-V4SR–RR-2027 
 Motorcycles/CFMOTO/cfmoto-800nk-2023.jpg -> CFMOTO-800NK-2023
-Motorcycles/CFMOTO/cfmoto-450clc-2023.jpg -> CFMOTO-450CL–C-2023
-Motorcycles/CFMOTO/cfmoto-450mt-2023.jpg -> CFMOTO-450MT-2023
-Motorcycles/CFMOTO/cfmoto-450nk-2023.jpg -> CFMOTO-450NK-2023
-Motorcycles/CFMOTO/cfmoto-450sr-2023.jpg -> CFMOTO-450SR-2023
-Motorcycles/CFMOTO/cfmoto-675srr-r-2025.jpg -> CFMOTO-675SR–RR-2025
-Motorcycles/CFMOTO/cfmoto-700clx-2021.jpg -> CFMOTO-700CL–X-2021
-Motorcycles/CFMOTO/cfmoto-700clxsport-2022.jpg -> CFMOTO-700CL–X-sport-
-Motorcycles/CFMOTO/cfmoto-800mtx-2025.jpg -> CFMOTO-800MTX-2025
-Motorcycles/CFMOTO/cfmoto-800nk-2023.jpg -> CFMOTO-800NK-2023
-Motorcycles/CFMOTO/cfmoto-300sr-2020.jpg -> CFMOTO-300SR-2020

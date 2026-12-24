@@ -1,8 +1,16 @@
 # Ducati Reference Sheets
 
-[← Back to All Brands](../../README.md)
+[← All Brands](../../README.md) &nbsp;•&nbsp; **6 Sheets**
 
-| | | |
-| :---: | :---: | :---: |
-| [![Ducati 1199 Panigale](./ducati-1199-panigale.jpg)](./ducati-1199-panigale.jpg?raw=true)<br>**Ducati 1199 Panigale** | [![Ducati 1299 Panigale](./ducati-1299-panigale.jpg)](./ducati-1299-panigale.jpg?raw=true)<br>**Ducati 1299 Panigale** | [![Ducati Panigale V2](./ducati-panigale-v2.jpg)](./ducati-panigale-v2.jpg?raw=true)<br>**Ducati Panigale V2** |
-| [![Ducati Panigale V4 Sp2](./ducati-panigale-v4-SP2.jpg)](./ducati-panigale-v4-SP2.jpg?raw=true)<br>**Ducati Panigale V4 Sp2** | [![Ducati Panigale V4 R](./ducati-panigale-v4-r.jpg)](./ducati-panigale-v4-r.jpg?raw=true)<br>**Ducati Panigale V4 R** | [![Ducati Panigale V4](./ducati-panigale-v4.jpeg)](./ducati-panigale-v4.jpeg?raw=true)<br>**Ducati Panigale V4** |
+<table>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="./ducati-1199-panigale.jpg?raw=true"><img src="./ducati-1199-panigale.jpg" alt="Ducati 1199 Panigale" height="160"></a><br><br><a href="./ducati-1199-panigale.jpg?raw=true"><b>Ducati 1199 Panigale</b></a><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="./ducati-1299-panigale.jpg?raw=true"><img src="./ducati-1299-panigale.jpg" alt="Ducati 1299 Panigale" height="160"></a><br><br><a href="./ducati-1299-panigale.jpg?raw=true"><b>Ducati 1299 Panigale</b></a><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="./ducati-panigale-v2.jpg?raw=true"><img src="./ducati-panigale-v2.jpg" alt="Ducati Panigale V2" height="160"></a><br><br><a href="./ducati-panigale-v2.jpg?raw=true"><b>Ducati Panigale V2</b></a><br><sub>JPG • Full Resolution</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="./ducati-panigale-v4-SP2.jpg?raw=true"><img src="./ducati-panigale-v4-SP2.jpg" alt="Ducati Panigale V4 Sp2" height="160"></a><br><br><a href="./ducati-panigale-v4-SP2.jpg?raw=true"><b>Ducati Panigale V4 Sp2</b></a><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="./ducati-panigale-v4-r.jpg?raw=true"><img src="./ducati-panigale-v4-r.jpg" alt="Ducati Panigale V4 R" height="160"></a><br><br><a href="./ducati-panigale-v4-r.jpg?raw=true"><b>Ducati Panigale V4 R</b></a><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="./ducati-panigale-v4.jpeg?raw=true"><img src="./ducati-panigale-v4.jpeg" alt="Ducati Panigale V4" height="160"></a><br><br><a href="./ducati-panigale-v4.jpeg?raw=true"><b>Ducati Panigale V4</b></a><br><sub>JPEG • Full Resolution</sub></td>
+  </tr>
+</table>
