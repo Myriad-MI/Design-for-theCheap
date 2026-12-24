@@ -1,5 +1,0 @@
-Motorcycles/Ducati/image_2bf03.jpg -> ducati-panigale-v2
-Motorcycles/Ducati/image_4522cf8c.jpg -> ducati-panigale-v4-r
-Motorcycles/Ducati/image_a6e8f74c.jpg -> ducati-1199-panigale
-Motorcycles/Ducati/image_d72ee9f6.jpg -> ducati-1299-panigale
-Motorcycles/Ducati/image_faa6782e.jpg -> ducati-panigale-v4-SP2

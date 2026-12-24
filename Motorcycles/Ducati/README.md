@@ -4,5 +4,5 @@
 
 | | | |
 | :---: | :---: | :---: |
-| [![Ducati Panigale V4](./ducati-panigale-v4.jpeg)](./ducati-panigale-v4.jpeg?raw=true)<br>**Ducati Panigale V4** | [![Image 2Bf03](./image_2bf03.jpg)](./image_2bf03.jpg?raw=true)<br>**Image 2Bf03** | [![Image 4522Cf8C](./image_4522cf8c.jpg)](./image_4522cf8c.jpg?raw=true)<br>**Image 4522Cf8C** |
-| [![Image A6E8F74C](./image_a6e8f74c.jpg)](./image_a6e8f74c.jpg?raw=true)<br>**Image A6E8F74C** | [![Image D72Ee9F6](./image_d72ee9f6.jpg)](./image_d72ee9f6.jpg?raw=true)<br>**Image D72Ee9F6** | [![Image Faa6782E](./image_faa6782e.jpg)](./image_faa6782e.jpg?raw=true)<br>**Image Faa6782E** |
+| [![Ducati 1199 Panigale](./ducati-1199-panigale.jpg)](./ducati-1199-panigale.jpg?raw=true)<br>**Ducati 1199 Panigale** | [![Ducati 1299 Panigale](./ducati-1299-panigale.jpg)](./ducati-1299-panigale.jpg?raw=true)<br>**Ducati 1299 Panigale** | [![Ducati Panigale V2](./ducati-panigale-v2.jpg)](./ducati-panigale-v2.jpg?raw=true)<br>**Ducati Panigale V2** |
+| [![Ducati Panigale V4 Sp2](./ducati-panigale-v4-SP2.jpg)](./ducati-panigale-v4-SP2.jpg?raw=true)<br>**Ducati Panigale V4 Sp2** | [![Ducati Panigale V4 R](./ducati-panigale-v4-r.jpg)](./ducati-panigale-v4-r.jpg?raw=true)<br>**Ducati Panigale V4 R** | [![Ducati Panigale V4](./ducati-panigale-v4.jpeg)](./ducati-panigale-v4.jpeg?raw=true)<br>**Ducati Panigale V4** |
