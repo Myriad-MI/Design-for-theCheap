@@ -1,4 +1,4 @@
-name: Auto-Update Brand Galleries
+name: Auto-Manage & Update Brand Galleries
 
 on:
   workflow_dispatch:
@@ -6,6 +6,7 @@ on:
     branches:
       - main
     paths:
+      - 'rename.txt'
       - '**.png'
       - '**.jpg'
       - '**.jpeg'
@@ -19,13 +20,53 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Generate README galleries
+      - name: Process renames, deletions, and generate galleries
         run: |
           python3 -c '
           import os, re, urllib.parse
 
+          # 1. Process rename.txt (Renames and DELETE: commands)
+          if os.path.exists("rename.txt"):
+              with open("rename.txt", "r") as f:
+                  lines = f.readlines()
+
+              remaining_lines = []
+              for line in lines:
+                  clean = line.strip()
+                  if not clean or clean.startswith("#"):
+                      remaining_lines.append(line)
+                      continue
+
+                  # Handle DELETE: command
+                  if clean.upper().startswith("DELETE:"):
+                      target_path = clean.split(":", 1)[1].strip()
+                      if os.path.exists(target_path) and os.path.isfile(target_path):
+                          os.remove(target_path)
+                      else:
+                          remaining_lines.append(line)
+                      continue
+
+                  # Handle Rename command (old_path -> new_name)
+                  if "->" in clean:
+                      old_path, new_name = [x.strip() for x in clean.split("->", 1)]
+                      if os.path.exists(old_path) and os.path.isfile(old_path):
+                          folder = os.path.dirname(old_path)
+                          ext = os.path.splitext(old_path)[1]
+                          if not new_name.lower().endswith(ext.lower()):
+                              new_name += ext
+                          new_path = os.path.join(folder, new_name)
+                          os.rename(old_path, new_path)
+                      else:
+                          remaining_lines.append(line)
+                  else:
+                      remaining_lines.append(line)
+
+              with open("rename.txt", "w") as f:
+                  f.writelines(remaining_lines)
+
+          # 2. Helper functions for gallery titles
           exts = (".png", ".jpg", ".jpeg", ".webp")
 
           def format_label(name):
@@ -44,6 +85,10 @@ jobs:
           def write_gallery(folder_path, brand_title, depth):
               images = sorted([f for f in os.listdir(folder_path) if f.lower().endswith(exts)])
               if not images:
+                  # Remove empty README.md if all images in a folder were deleted
+                  readme_path = os.path.join(folder_path, "README.md")
+                  if os.path.exists(readme_path):
+                      os.remove(readme_path)
                   return 0
 
               back_link = "../" * depth + "README.md"
@@ -75,6 +120,7 @@ jobs:
                   f.write("\n".join(sub_lines))
               return len(images)
 
+          # 3. Scan 1-level and 2-level folders
           root_lines = [
               "# CAD Reference Sheets",
               "",
@@ -85,15 +131,13 @@ jobs:
           top_folders = sorted([d for d in os.listdir(".") if os.path.isdir(d) and not d.startswith(".")])
 
           for top in top_folders:
-              # Check 1-level deep (e.g., KTM/img.png)
               direct_count = write_gallery(top, format_label(top), 1)
-              
-              # Check 2-levels deep (e.g., Motorcycles/KTM/img.png)
+
               sub_folders = sorted([
                   s for s in os.listdir(top)
                   if os.path.isdir(os.path.join(top, s)) and not s.startswith(".")
               ])
-              
+
               cat_entries = []
               for sub in sub_folders:
                   sub_path = os.path.join(top, sub)
@@ -116,10 +160,10 @@ jobs:
               f.write("\n".join(root_lines))
           '
 
-      - name: Commit updated READMEs
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add -A
-          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update brand thumbnail galleries"
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-manage files and update galleries"
           git push
