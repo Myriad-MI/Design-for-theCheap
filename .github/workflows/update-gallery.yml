@@ -25,7 +25,7 @@ jobs:
       - name: Process renames, deletions, and generate galleries
         run: |
           python3 -c '
-          import os, re, urllib.parse
+          import os, re, html, urllib.parse
 
           # 1. Process rename.txt (Renames and DELETE: commands)
           if os.path.exists("rename.txt"):
@@ -104,8 +104,8 @@ jobs:
               row = []
               for img in images:
                   encoded_img = urllib.parse.quote(img)
-                  title = format_img_title(img)
-                  cell = f"[![{title}](./{encoded_img})](./{encoded_img}?raw=true)<br>**{title}**"
+                  safe_title = html.escape(format_img_title(img))
+                  cell = f"<a href=\"./{encoded_img}?raw=true\"><img src=\"./{encoded_img}\" alt=\"{safe_title}\"></a><br><a href=\"./{encoded_img}?raw=true\"><b>{safe_title}</b></a>"
                   row.append(cell)
                   if len(row) == 3:
                       sub_lines.append("| " + " | ".join(row) + " |")
