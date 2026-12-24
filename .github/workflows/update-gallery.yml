@@ -95,26 +95,37 @@ jobs:
               sub_lines = [
                   f"# {brand_title} Reference Sheets",
                   "",
-                  f"[← Back to All Brands]({back_link})",
+                  f"[← All Brands]({back_link}) &nbsp;•&nbsp; **{len(images)} Sheets**",
                   "",
-                  "| | | |",
-                  "| :---: | :---: | :---: |"
+                  "<table>"
               ]
 
               row = []
               for img in images:
                   encoded_img = urllib.parse.quote(img)
                   safe_title = html.escape(format_img_title(img))
-                  cell = f"<a href=\"./{encoded_img}?raw=true\"><img src=\"./{encoded_img}\" alt=\"{safe_title}\"></a><br><a href=\"./{encoded_img}?raw=true\"><b>{safe_title}</b></a>"
+                  ext_label = os.path.splitext(img)[1].lstrip(".").upper()
+
+                  cell = (
+                      f"<td width=\"33%\" align=\"center\" valign=\"bottom\">"
+                      f"<a href=\"./{encoded_img}?raw=true\">"
+                      f"<img src=\"./{encoded_img}\" alt=\"{safe_title}\" height=\"160\">"
+                      f"</a><br><br>"
+                      f"<a href=\"./{encoded_img}?raw=true\"><b>{safe_title}</b></a><br>"
+                      f"<sub>{ext_label} • Full Resolution</sub>"
+                      f"</td>"
+                  )
                   row.append(cell)
                   if len(row) == 3:
-                      sub_lines.append("| " + " | ".join(row) + " |")
+                      sub_lines.append("  <tr>\n    " + "\n    ".join(row) + "\n  </tr>")
                       row = []
 
               if row:
                   while len(row) < 3:
-                      row.append("")
-                  sub_lines.append("| " + " | ".join(row) + " |")
+                      row.append("<td width=\"33%\"></td>")
+                  sub_lines.append("  <tr>\n    " + "\n    ".join(row) + "\n  </tr>")
+
+              sub_lines.append("</table>")
 
               with open(os.path.join(folder_path, "README.md"), "w") as f:
                   f.write("\n".join(sub_lines))
