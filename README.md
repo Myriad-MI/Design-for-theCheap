@@ -9,6 +9,7 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 
 ## Motorcycles
 
+* **[BENDA](./Motorcycles/BENDA/)** (7 sheets)
 * **[CFMOTO](./Motorcycles/CFMOTO/)** (12 sheets)
 * **[Ducati](./Motorcycles/Ducati/)** (6 sheets)
 * **[Kove](./Motorcycles/Kove/)** (3 sheets)
