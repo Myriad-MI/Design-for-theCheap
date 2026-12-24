@@ -69,18 +69,23 @@ jobs:
           # 2. Helper functions for gallery titles
           exts = (".png", ".jpg", ".jpeg", ".webp")
 
+          def smart_title(text):
+              clean = text.replace("-", " ").replace("_", " ")
+              words = clean.split(" ")
+              # Keep any word that already contains an uppercase letter as-is
+              return " ".join(w if any(c.isupper() for c in w) else w.capitalize() for w in words)
+
           def format_label(name):
-              clean = name.replace("-", " ").replace("_", " ")
-              return clean if clean.isupper() else clean.title()
+              return smart_title(name)
 
           def format_img_title(filename):
               base = os.path.splitext(filename)[0]
               match = re.search(r"[-_]((?:19|20)\d{2}(?:[-_](?:19|20)\d{2})?)$", base)
               if match:
                   year_part = match.group(1).replace("_", "-")
-                  name_part = base[:match.start()].replace("-", " ").replace("_", " ").title()
+                  name_part = smart_title(base[:match.start()])
                   return f"{name_part} ({year_part})"
-              return base.replace("-", " ").replace("_", " ").title()
+              return smart_title(base)
 
           def write_gallery(folder_path, brand_title, depth):
               images = sorted([f for f in os.listdir(folder_path) if f.lower().endswith(exts)])
