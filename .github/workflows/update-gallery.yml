@@ -102,7 +102,7 @@ jobs:
                   "",
                   f"[← All Brands]({back_link}) &nbsp;•&nbsp; **{len(images)} Sheets**",
                   "",
-                  "<table>"
+                  "<table width=\"100%\">"
               ]
 
               row = []
@@ -112,11 +112,11 @@ jobs:
                   ext_label = os.path.splitext(img)[1].lstrip(".").upper()
 
                   cell = (
-                      f"<td width=\"33%\" align=\"center\" valign=\"bottom\">"
+                      f"<td width=\"33.3%\" align=\"center\" valign=\"top\">"
                       f"<a href=\"./{encoded_img}\">"
                       f"<img src=\"./{encoded_img}\" alt=\"{safe_title}\" width=\"100%\">"
-                      f"</a><br><br>"
-                      f"<a href=\"./{encoded_img}\"><b>{safe_title}</b></a><br>"
+                      f"</a><br>"
+                      f"<b>{safe_title}</b><br>"
                       f"<sub>{ext_label} • Full Resolution</sub>"
                       f"</td>"
                   )
@@ -127,7 +127,7 @@ jobs:
 
               if row:
                   while len(row) < 3:
-                      row.append("<td width=\"33%\"></td>")
+                      row.append("<td width=\"33.3%\"></td>")
                   sub_lines.append("  <tr>\n    " + "\n    ".join(row) + "\n  </tr>")
 
               sub_lines.append("</table>")
