@@ -16,4 +16,4 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 * **[Kove](./Motorcycles/Kove/)** (3 sheets)
 * **[Lifan(PFMOTO)](./Motorcycles/Lifan%28PFMOTO%29/)** (20 sheets)
 * **[QJmotors](./Motorcycles/QJmotors/)** (2 sheets)
-* **[ZONTES](./Motorcycles/ZONTES/)** (19 sheets)
+* **[ZONTES](./Motorcycles/ZONTES/)** (21 sheets)
