@@ -5,7 +5,7 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 ## Cars
 
 * **[Lamborghini](./Cars/Lamborghini/)** (19 sheets)
-* **[Miscellaneous](./Cars/Miscellaneous/)** (12 sheets)
+* **[Miscellaneous](./Cars/Miscellaneous/)** (14 sheets)
 
 ## Motorcycles
 
