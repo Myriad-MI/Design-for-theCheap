@@ -1,5 +1,5 @@
 If you want to make your own images, use a few of my images as input with this prompt in Gemini AI/ Google AI mode:
- ```text
+```text
 Using the attached image strictly as a grid, layout, lighting, and graphic style reference, generate a single-sheet 4-View Motorcycle Technical CAD Orthographic Reference Sheet for the [MOTORCYCLE MODEL NAME] in [SELECTED COLORWAY].
 
 Header & Background:
