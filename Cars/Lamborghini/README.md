@@ -1,6 +1,6 @@
 # Lamborghini Reference Sheets
 
-[← All Brands](../../README.md) &nbsp;•&nbsp; **19 Sheets**
+[← All Brands](../../README.md) &nbsp;•&nbsp; **18 Sheets**
 
 <table width="100%">
   <tr>
@@ -20,22 +20,17 @@
   </tr>
   <tr>
     <td width="33.3%" align="center" valign="top"><a href="./image_b020c4b6.jpg"><img src="./image_b020c4b6.jpg" alt="Image B020c4b6" width="100%"></a><br><b>Image B020c4b6</b><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33.3%" align="center" valign="top"><a href="./image_b021afc3.jpg"><img src="./image_b021afc3.jpg" alt="Image B021afc3" width="100%"></a><br><b>Image B021afc3</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_bb601f17.jpg"><img src="./image_bb601f17.jpg" alt="Image Bb601f17" width="100%"></a><br><b>Image Bb601f17</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_c5126d22.jpg"><img src="./image_c5126d22.jpg" alt="Image C5126d22" width="100%"></a><br><b>Image C5126d22</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_c5126d22.jpg"><img src="./image_c5126d22.jpg" alt="Image C5126d22" width="100%"></a><br><b>Image C5126d22</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_c99cf317.jpg"><img src="./image_c99cf317.jpg" alt="Image C99cf317" width="100%"></a><br><b>Image C99cf317</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_e7af2aa2.jpg"><img src="./image_e7af2aa2.jpg" alt="Image E7af2aa2" width="100%"></a><br><b>Image E7af2aa2</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_ee82e58d.jpg"><img src="./image_ee82e58d.jpg" alt="Image Ee82e58d" width="100%"></a><br><b>Image Ee82e58d</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_ee82e58d.jpg"><img src="./image_ee82e58d.jpg" alt="Image Ee82e58d" width="100%"></a><br><b>Image Ee82e58d</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_f32d1616.jpg"><img src="./image_f32d1616.jpg" alt="Image F32d1616" width="100%"></a><br><b>Image F32d1616</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_f3958cd2.jpg"><img src="./image_f3958cd2.jpg" alt="Image F3958cd2" width="100%"></a><br><b>Image F3958cd2</b><br><sub>JPG • Full Resolution</sub></td>
-  </tr>
-  <tr>
     <td width="33.3%" align="center" valign="top"><a href="./image_fc86b90.jpg"><img src="./image_fc86b90.jpg" alt="Image Fc86b90" width="100%"></a><br><b>Image Fc86b90</b><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33.3%"></td>
-    <td width="33.3%"></td>
   </tr>
 </table>
