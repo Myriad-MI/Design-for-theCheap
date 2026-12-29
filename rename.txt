@@ -1,5 +1,0 @@
-Cars/Lamborghini/image_6412b66d.jpg -> Lamborghini-urraco-P250-1973
-Cars/Lamborghini/image_7a11b66d.jpg -> Lamborghini-LM002-1986
-Cars/Lamborghini/image_7ef44bff.jpg -> Lamborghini-fenomeno
-Cars/Lamborghini/image_b020c4b6.jpg -> Lamborghini-revuelto-SV-2027
-Cars/Lamborghini/image_bb601f17.jpg -> Lamborghini-temerario-GT3
