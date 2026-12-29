@@ -1,0 +1,7 @@
+Cars/Lamborghini/image_1d75552d.jpg -> Lamborghini-P147-canto-1999
+
+Cars/Lamborghini/image_1df21ee7.jpg -> Lamborghini-SC63
+
+Cars/Lamborghini/image_3d57c28f.jpg -> Lamborghini-countach-LP-500-prototype-1971
+
+Cars/Lamborghini/image_3d57ea39.jpg -> Lamborghini-SC20
