@@ -1,6 +1,6 @@
 # Lamborghini Reference Sheets
 
-[← All Brands](../../README.md) &nbsp;•&nbsp; **75 Sheets**
+[← All Brands](../../README.md) &nbsp;•&nbsp; **74 Sheets**
 
 <table width="100%">
   <tr>
@@ -79,53 +79,53 @@
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-temerario-super-trofeo-2026.jpg"><img src="./Lamborghini-temerario-super-trofeo-2026.jpg" alt="Lamborghini Temerario Super Trofeo (2026)" width="100%"></a><br><b>Lamborghini Temerario Super Trofeo (2026)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-terzo-mellenio-2017.jpg"><img src="./Lamborghini-terzo-mellenio-2017.jpg" alt="Lamborghini Terzo Mellenio (2017)" width="100%"></a><br><b>Lamborghini Terzo Mellenio (2017)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-terzo-millenio-2017.jpg"><img src="./Lamborghini-terzo-millenio-2017.jpg" alt="Lamborghini Terzo Millenio (2017)" width="100%"></a><br><b>Lamborghini Terzo Millenio (2017)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urraco-P300.jpg"><img src="./Lamborghini-urraco-P300.jpg" alt="Lamborghini Urraco P300" width="100%"></a><br><b>Lamborghini Urraco P300</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-2018.jpg"><img src="./Lamborghini-urus-2018.jpg" alt="Lamborghini Urus (2018)" width="100%"></a><br><b>Lamborghini Urus (2018)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-2018.jpg"><img src="./Lamborghini-urus-2018.jpg" alt="Lamborghini Urus (2018)" width="100%"></a><br><b>Lamborghini Urus (2018)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-Off%E2%80%93Road-package-2018.jpg"><img src="./Lamborghini-urus-Off%E2%80%93Road-package-2018.jpg" alt="Lamborghini Urus Off–Road Package (2018)" width="100%"></a><br><b>Lamborghini Urus Off–Road Package (2018)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-SE-2024.jpg"><img src="./Lamborghini-urus-SE-2024.jpg" alt="Lamborghini Urus SE (2024)" width="100%"></a><br><b>Lamborghini Urus SE (2024)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-ST%E2%80%93X.jpg"><img src="./Lamborghini-urus-ST%E2%80%93X.jpg" alt="Lamborghini Urus ST–X" width="100%"></a><br><b>Lamborghini Urus ST–X</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-ST%E2%80%93X.jpg"><img src="./Lamborghini-urus-ST%E2%80%93X.jpg" alt="Lamborghini Urus ST–X" width="100%"></a><br><b>Lamborghini Urus ST–X</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-concept-2012.jpg"><img src="./Lamborghini-urus-concept-2012.jpg" alt="Lamborghini Urus Concept (2012)" width="100%"></a><br><b>Lamborghini Urus Concept (2012)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-urus-performant%C3%A9-2022.jpg"><img src="./Lamborghini-urus-performant%C3%A9-2022.jpg" alt="Lamborghini Urus Performanté (2022)" width="100%"></a><br><b>Lamborghini Urus Performanté (2022)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-veneno-2013.jpg"><img src="./Lamborghini-veneno-2013.jpg" alt="Lamborghini Veneno (2013)" width="100%"></a><br><b>Lamborghini Veneno (2013)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-veneno-2013.jpg"><img src="./Lamborghini-veneno-2013.jpg" alt="Lamborghini Veneno (2013)" width="100%"></a><br><b>Lamborghini Veneno (2013)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-veneno-roadster-2014.jpg"><img src="./Lamborghini-veneno-roadster-2014.jpg" alt="Lamborghini Veneno Roadster (2014)" width="100%"></a><br><b>Lamborghini Veneno Roadster (2014)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-zagato-raptor-1996.jpg"><img src="./Lamborghini-zagato-raptor-1996.jpg" alt="Lamborghini Zagato Raptor (1996)" width="100%"></a><br><b>Lamborghini Zagato Raptor (1996)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_1d75552d.jpg"><img src="./image_1d75552d.jpg" alt="Image 1d75552d" width="100%"></a><br><b>Image 1d75552d</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_1d75552d.jpg"><img src="./image_1d75552d.jpg" alt="Image 1d75552d" width="100%"></a><br><b>Image 1d75552d</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_1df21ee7.jpg"><img src="./image_1df21ee7.jpg" alt="Image 1df21ee7" width="100%"></a><br><b>Image 1df21ee7</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_1f8ee88.jpg"><img src="./image_1f8ee88.jpg" alt="Image 1f8ee88" width="100%"></a><br><b>Image 1f8ee88</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_3d57c28f.jpg"><img src="./image_3d57c28f.jpg" alt="Image 3d57c28f" width="100%"></a><br><b>Image 3d57c28f</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_3d57c28f.jpg"><img src="./image_3d57c28f.jpg" alt="Image 3d57c28f" width="100%"></a><br><b>Image 3d57c28f</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_3d57ea39.jpg"><img src="./image_3d57ea39.jpg" alt="Image 3d57ea39" width="100%"></a><br><b>Image 3d57ea39</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_6412b66d.jpg"><img src="./image_6412b66d.jpg" alt="Image 6412b66d" width="100%"></a><br><b>Image 6412b66d</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_77e77599.jpg"><img src="./image_77e77599.jpg" alt="Image 77e77599" width="100%"></a><br><b>Image 77e77599</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_77e77599.jpg"><img src="./image_77e77599.jpg" alt="Image 77e77599" width="100%"></a><br><b>Image 77e77599</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_7a11b66d.jpg"><img src="./image_7a11b66d.jpg" alt="Image 7a11b66d" width="100%"></a><br><b>Image 7a11b66d</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_7ef44bff.jpg"><img src="./image_7ef44bff.jpg" alt="Image 7ef44bff" width="100%"></a><br><b>Image 7ef44bff</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_b020c4b6.jpg"><img src="./image_b020c4b6.jpg" alt="Image B020c4b6" width="100%"></a><br><b>Image B020c4b6</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_b020c4b6.jpg"><img src="./image_b020c4b6.jpg" alt="Image B020c4b6" width="100%"></a><br><b>Image B020c4b6</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_bb601f17.jpg"><img src="./image_bb601f17.jpg" alt="Image Bb601f17" width="100%"></a><br><b>Image Bb601f17</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_c5126d22.jpg"><img src="./image_c5126d22.jpg" alt="Image C5126d22" width="100%"></a><br><b>Image C5126d22</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_c99cf317.jpg"><img src="./image_c99cf317.jpg" alt="Image C99cf317" width="100%"></a><br><b>Image C99cf317</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_c99cf317.jpg"><img src="./image_c99cf317.jpg" alt="Image C99cf317" width="100%"></a><br><b>Image C99cf317</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_e7af2aa2.jpg"><img src="./image_e7af2aa2.jpg" alt="Image E7af2aa2" width="100%"></a><br><b>Image E7af2aa2</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_ee82e58d.jpg"><img src="./image_ee82e58d.jpg" alt="Image Ee82e58d" width="100%"></a><br><b>Image Ee82e58d</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./image_f32d1616.jpg"><img src="./image_f32d1616.jpg" alt="Image F32d1616" width="100%"></a><br><b>Image F32d1616</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./image_f32d1616.jpg"><img src="./image_f32d1616.jpg" alt="Image F32d1616" width="100%"></a><br><b>Image F32d1616</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_f3958cd2.jpg"><img src="./image_f3958cd2.jpg" alt="Image F3958cd2" width="100%"></a><br><b>Image F3958cd2</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./image_fc86b90.jpg"><img src="./image_fc86b90.jpg" alt="Image Fc86b90" width="100%"></a><br><b>Image Fc86b90</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%"></td>
   </tr>
 </table>
