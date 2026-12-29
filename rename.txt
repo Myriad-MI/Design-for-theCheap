@@ -1,0 +1,8 @@
+Cars/Lamborghini/image_77e77599.jpg -> Lamborghini-gallardo-spyder
+Cars/Lamborghini/image_c5126d22.jpg -> Lamborghini-huracán-spyder
+Cars/Lamborghini/image_c99cf317.jpg -> Lamborghini-revuelto
+Cars/Lamborghini/image_e7af2aa2.jpg-> Lamborghini-sesto-elemento
+Cars/Lamborghini/image_ee82e58d.jpg -> Lamborghini-SC18-alston
+Cars/Lamborghini/image_f32d1616.jpg -> Lamborghini-cala-1995
+Cars/Lamborghini/image_fc86b90.jpg -> Lamborghini-essenza-SCV12
+Cars/Lamborghini/image_f3958cd2.jpg -> Lamborghini-temerario
