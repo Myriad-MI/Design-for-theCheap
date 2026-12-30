@@ -31,10 +31,10 @@
   <tr>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-LP400S.jpg"><img src="./Lamborghini-countach-LP400S.jpg" alt="Lamborghini Countach LP400S" width="100%"></a><br><b>Lamborghini Countach LP400S</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-LPI-800%E2%80%934-2021.jpg"><img src="./Lamborghini-countach-LPI-800%E2%80%934-2021.jpg" alt="Lamborghini Countach LPI 800–4 (2021)" width="100%"></a><br><b>Lamborghini Countach LPI 800–4 (2021)</b><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-diablo-VT-roadster-1995.jpg"><img src="./Lamborghini-diablo-VT-roadster-1995.jpg" alt="Lamborghini Diablo VT Roadster (1995)" width="100%"></a><br><b>Lamborghini Diablo VT Roadster (1995)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-diablo-1990.jpg"><img src="./Lamborghini-diablo-1990.jpg" alt="Lamborghini Diablo (1990)" width="100%"></a><br><b>Lamborghini Diablo (1990)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-diablo.jpg"><img src="./Lamborghini-diablo.jpg" alt="Lamborghini Diablo" width="100%"></a><br><b>Lamborghini Diablo</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-diablo-VT-roadster-1995.jpg"><img src="./Lamborghini-diablo-VT-roadster-1995.jpg" alt="Lamborghini Diablo VT Roadster (1995)" width="100%"></a><br><b>Lamborghini Diablo VT Roadster (1995)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-egoista-2013.jpg"><img src="./Lamborghini-egoista-2013.jpg" alt="Lamborghini Egoista (2013)" width="100%"></a><br><b>Lamborghini Egoista (2013)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-espada-400-GT-series-III.jpg"><img src="./Lamborghini-espada-400-GT-series-III.jpg" alt="Lamborghini Espada 400 GT Series III" width="100%"></a><br><b>Lamborghini Espada 400 GT Series III</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
