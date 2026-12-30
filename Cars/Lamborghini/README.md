@@ -9,9 +9,9 @@
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-P147-canto-1999.jpg"><img src="./Lamborghini-P147-canto-1999.jpg" alt="Lamborghini P147 Canto (1999)" width="100%"></a><br><b>Lamborghini P147 Canto (1999)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-SC18-alston.jpg"><img src="./Lamborghini-SC18-alston.jpg" alt="Lamborghini SC18 Alston" width="100%"></a><br><b>Lamborghini SC18 Alston</b><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-SC20.jpg"><img src="./Lamborghini-SC20.jpg" alt="Lamborghini SC20" width="100%"></a><br><b>Lamborghini SC20</b><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-SC63.jpg"><img src="./Lamborghini-SC63.jpg" alt="Lamborghini SC63" width="100%"></a><br><b>Lamborghini SC63</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-SC18-alston-2018.jpg"><img src="./Lamborghini-SC18-alston-2018.jpg" alt="Lamborghini SC18 Alston (2018)" width="100%"></a><br><b>Lamborghini SC18 Alston (2018)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-SC20-2020.jpg"><img src="./Lamborghini-SC20-2020.jpg" alt="Lamborghini SC20 (2020)" width="100%"></a><br><b>Lamborghini SC20 (2020)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-SC63-2023.jpg"><img src="./Lamborghini-SC63-2023.jpg" alt="Lamborghini SC63 (2023)" width="100%"></a><br><b>Lamborghini SC63 (2023)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-asterion-LPI-910%E2%80%934-2014.jpg"><img src="./Lamborghini-asterion-LPI-910%E2%80%934-2014.jpg" alt="Lamborghini Asterion LPI 910–4 (2014)" width="100%"></a><br><b>Lamborghini Asterion LPI 910–4 (2014)</b><br><sub>JPG • Full Resolution</sub></td>
@@ -44,7 +44,7 @@
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-faena-frua-1978.jpg"><img src="./Lamborghini-faena-frua-1978.jpg" alt="Lamborghini Faena Frua (1978)" width="100%"></a><br><b>Lamborghini Faena Frua (1978)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-fenomeno.jpg"><img src="./Lamborghini-fenomeno.jpg" alt="Lamborghini Fenomeno" width="100%"></a><br><b>Lamborghini Fenomeno</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-fenomeno-2025.jpg"><img src="./Lamborghini-fenomeno-2025.jpg" alt="Lamborghini Fenomeno (2025)" width="100%"></a><br><b>Lamborghini Fenomeno (2025)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-gallardo-LP-560%E2%80%934-GT3-2009.jpg"><img src="./Lamborghini-gallardo-LP-560%E2%80%934-GT3-2009.jpg" alt="Lamborghini Gallardo LP 560–4 GT3 (2009)" width="100%"></a><br><b>Lamborghini Gallardo LP 560–4 GT3 (2009)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-gallardo-spyder.jpg"><img src="./Lamborghini-gallardo-spyder.jpg" alt="Lamborghini Gallardo Spyder" width="100%"></a><br><b>Lamborghini Gallardo Spyder</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>

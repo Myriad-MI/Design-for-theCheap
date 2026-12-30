@@ -1,4 +1,0 @@
-Cars/Lamborghini/Lamborghini-SC18-alston.jpg -> Lamborghini-SC18-alston-2018
-Cars/Lamborghini/Lamborghini-SC20.jpg -> Lamborghini-SC20-2020
-Cars/Lamborghini/Lamborghini-SC63.jpg -> Lamborghini-SC63-2023
-Cars/Lamborghini/Lamborghini-fenomeno.jpg -> Lamborghini-fenomeno-2025
