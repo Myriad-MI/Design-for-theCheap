@@ -24,12 +24,12 @@
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-centenario-LP-770%E2%80%934-2016.jpg"><img src="./Lamborghini-centenario-LP-770%E2%80%934-2016.jpg" alt="Lamborghini Centenario LP 770–4 (2016)" width="100%"></a><br><b>Lamborghini Centenario LP 770–4 (2016)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-25th-anniversary.jpg"><img src="./Lamborghini-countach-25th-anniversary.jpg" alt="Lamborghini Countach 25th Anniversary" width="100%"></a><br><b>Lamborghini Countach 25th Anniversary</b><br><sub>JPG • Full Resolution</sub></td>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-5000-QV.jpg"><img src="./Lamborghini-countach-5000-QV.jpg" alt="Lamborghini Countach 5000 QV" width="100%"></a><br><b>Lamborghini Countach 5000 QV</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-25th-anniversary-1988.jpg"><img src="./Lamborghini-countach-25th-anniversary-1988.jpg" alt="Lamborghini Countach 25th Anniversary (1988)" width="100%"></a><br><b>Lamborghini Countach 25th Anniversary (1988)</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-5000-QV-1985.jpg"><img src="./Lamborghini-countach-5000-QV-1985.jpg" alt="Lamborghini Countach 5000 QV (1985)" width="100%"></a><br><b>Lamborghini Countach 5000 QV (1985)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-LP-500-prototype-1971.jpg"><img src="./Lamborghini-countach-LP-500-prototype-1971.jpg" alt="Lamborghini Countach LP 500 Prototype (1971)" width="100%"></a><br><b>Lamborghini Countach LP 500 Prototype (1971)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>
   <tr>
-    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-LP400S.jpg"><img src="./Lamborghini-countach-LP400S.jpg" alt="Lamborghini Countach LP400S" width="100%"></a><br><b>Lamborghini Countach LP400S</b><br><sub>JPG • Full Resolution</sub></td>
+    <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-LP400S-1978.jpg"><img src="./Lamborghini-countach-LP400S-1978.jpg" alt="Lamborghini Countach LP400S (1978)" width="100%"></a><br><b>Lamborghini Countach LP400S (1978)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-countach-LPI-800%E2%80%934-2021.jpg"><img src="./Lamborghini-countach-LPI-800%E2%80%934-2021.jpg" alt="Lamborghini Countach LPI 800–4 (2021)" width="100%"></a><br><b>Lamborghini Countach LPI 800–4 (2021)</b><br><sub>JPG • Full Resolution</sub></td>
     <td width="33.3%" align="center" valign="top"><a href="./Lamborghini-diablo-1990.jpg"><img src="./Lamborghini-diablo-1990.jpg" alt="Lamborghini Diablo (1990)" width="100%"></a><br><b>Lamborghini Diablo (1990)</b><br><sub>JPG • Full Resolution</sub></td>
   </tr>

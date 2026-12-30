@@ -1,3 +1,0 @@
-Cars/Lamborghini/Lamborghini-countach-25th-anniversary.jpg -> Lamborghini-countach-25th-anniversary-1988
-Cars/Lamborghini/Lamborghini-countach-5000-QV.jpg -> Lamborghini-countach-5000-QV-1985
-Cars/Lamborghini/Lamborghini-countach-LP400S.jpg -> Lamborghini-countach-LP400S-1978
