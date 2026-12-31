@@ -4,11 +4,12 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 
 ## Cars
 
-* **[Lamborghini](./Cars/Lamborghini/)** (73 sheets)
+* **[Lamborghini](./Cars/Lamborghini/)** (88 sheets)
 * **[Miscellaneous](./Cars/Miscellaneous/)** (14 sheets)
 
 ## Motorcycles
 
+* **[Aprilia](./Motorcycles/Aprilia/)** (23 sheets)
 * **[BENDA](./Motorcycles/BENDA/)** (7 sheets)
 * **[CFMOTO](./Motorcycles/CFMOTO/)** (12 sheets)
 * **[Ducati](./Motorcycles/Ducati/)** (6 sheets)
