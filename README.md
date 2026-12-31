@@ -1,3 +1,5 @@
+<h6>This repository consists of images made and modified using AI (Gemini & Google AI mode)</h6>
+
 # CAD Reference Sheets
 
 Uncompressed, full-resolution reference sheets organized by category and brand. Click any brand below to view its thumbnail gallery.
@@ -19,3 +21,6 @@ Uncompressed, full-resolution reference sheets organized by category and brand. 
 * **[QJmotors](./Motorcycles/QJmotors/)** (2 sheets)
 * **[Triumph](./Motorcycles/Triumph/)** (11 sheets)
 * **[ZONTES](./Motorcycles/ZONTES/)** (21 sheets)
+
+---
+<h6>This repository consists of vehicles in their signature factory launch color. If you want otherwise, use the Master Prompts to create in your own colorways using some of my images!!</h6>
